@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d388joxsqekvl"
-path="res://.godot/imported/test_sprites.png-cf541e1999e360235ca7280f588f43df.ctex"
+uid="uid://dwykulfctcmt1"
+path="res://.godot/imported/32.png-4f127437c89d3808fa10546a31b902b8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/tiles/test_sprites.png"
-dest_files=["res://.godot/imported/test_sprites.png-cf541e1999e360235ca7280f588f43df.ctex"]
+source_file="res://assets/tiles/emoji-datasource/img/facebook/sheets/32.png"
+dest_files=["res://.godot/imported/32.png-4f127437c89d3808fa10546a31b902b8.ctex"]
 
 [params]
 

@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://devswarnpfr0k"
-path="res://.godot/imported/bush_16x16.png-1789dd980adb87a54d9397f8afca64fb.ctex"
+uid="uid://bkyanyhexj7ba"
+path="res://.godot/imported/resources_32x32_tilesheet.png-bac7646751810999755e439228f586c3.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/tiles/bush_16x16.png"
-dest_files=["res://.godot/imported/bush_16x16.png-1789dd980adb87a54d9397f8afca64fb.ctex"]
+source_file="res://assets/tiles/resources_32x32_tilesheet.png"
+dest_files=["res://.godot/imported/resources_32x32_tilesheet.png-bac7646751810999755e439228f586c3.ctex"]
 
 [params]
 

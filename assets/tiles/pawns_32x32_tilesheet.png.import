@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dkpih5ohmc4e7"
-path="res://.godot/imported/tiles2.png-0afa4bd93f2f6c453fa85b54b92a0209.ctex"
+uid="uid://bpofarv05htqy"
+path="res://.godot/imported/pawns_32x32_tilesheet.png-b74a7444a2d7701602e2b8160aa8e4fc.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/tiles/tiles2.png"
-dest_files=["res://.godot/imported/tiles2.png-0afa4bd93f2f6c453fa85b54b92a0209.ctex"]
+source_file="res://assets/tiles/pawns_32x32_tilesheet.png"
+dest_files=["res://.godot/imported/pawns_32x32_tilesheet.png-b74a7444a2d7701602e2b8160aa8e4fc.ctex"]
 
 [params]
 

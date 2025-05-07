@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://dpj51vo4v1d47"
-path="res://.godot/imported/tree_16x16_background.png-0c73944023127aa4c6ee023f0b9ef224.ctex"
+uid="uid://bb844rm2btfgw"
+path="res://.godot/imported/32.png-0097a23baed743ee7882208653e6f539.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/tiles/tree_16x16_background.png"
-dest_files=["res://.godot/imported/tree_16x16_background.png-0c73944023127aa4c6ee023f0b9ef224.ctex"]
+source_file="res://assets/tiles/emoji-datasource/img/apple/sheets/32.png"
+dest_files=["res://.godot/imported/32.png-0097a23baed743ee7882208653e6f539.ctex"]
 
 [params]
 

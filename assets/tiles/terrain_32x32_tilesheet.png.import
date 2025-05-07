@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://jmccjvfxfswi"
-path="res://.godot/imported/output-onlinepngtools.png-3261bd80a0f1eb8636ea43e880f86b89.ctex"
+uid="uid://oshuojdjdfns"
+path="res://.godot/imported/terrain_32x32_tilesheet.png-0d1b511dd2b2462614acfc6713f5329f.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/tiles/output-onlinepngtools.png"
-dest_files=["res://.godot/imported/output-onlinepngtools.png-3261bd80a0f1eb8636ea43e880f86b89.ctex"]
+source_file="res://assets/tiles/terrain_32x32_tilesheet.png"
+dest_files=["res://.godot/imported/terrain_32x32_tilesheet.png-0d1b511dd2b2462614acfc6713f5329f.ctex"]
 
 [params]
 
